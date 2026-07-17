@@ -126,7 +126,7 @@ Business Insights
 > Add a screenshot of your Power BI dashboard here.
 
 ```markdown
-![Dashboard](images/dashboard.png)
+![dashboard](images/dashboard.png)
 ```
 
 ---
@@ -298,4 +298,4 @@ jupyter
 
 ---
 
-# ⭐ If you found this project useful, consider giving it a Star!
+
