@@ -123,11 +123,9 @@ Business Insights
 
 # 📈 Dashboard
 
-> Add a screenshot of your Power BI dashboard here.
+> Interactive Power BI dashboard showing sales, profit, customer segments, regional performance, and key business KPIs.
 
-```markdown
-![dashboard](images/dashboard.png)
-```
+![Retail Sales Dashboard](images/dashboard.png)
 
 ---
 
